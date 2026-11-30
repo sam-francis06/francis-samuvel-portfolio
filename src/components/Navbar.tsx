@@ -186,7 +186,7 @@ export default function Navbar() {
                   e.preventDefault();
                   handleNavigate('home');
                 }}
-                className="font-display text-sm font-bold tracking-[-0.03em] text-[#D6D1CE]"
+                className="font-display text-sm font-bold tracking-[-0.03em] text-[#FFFFFF]"
               >
                 {profile.brandName}
               </a>
@@ -196,7 +196,7 @@ export default function Navbar() {
                 aria-expanded={mobileOpen}
                 aria-controls="mobile-nav-drawer"
                 aria-label={mobileOpen ? 'Close navigation menu' : 'Open navigation menu'}
-                className="inline-flex h-8 w-8 items-center justify-center rounded-full border border-[#A09B99]/25 bg-[#0D0C0C]/90 text-[#D6D1CE] transition-all duration-200 hover:border-[#D6D1CE]/50 hover:bg-[#232323]"
+                className="inline-flex h-8 w-8 items-center justify-center rounded-full border border-white/20 bg-[#0D0C0C]/90 text-[#FFFFFF] transition-all duration-200 hover:border-white/40 hover:bg-[#232323]"
               >
                 {mobileOpen ? <X className="h-4 w-4" /> : <Menu className="h-4 w-4" />}
               </button>
@@ -226,13 +226,17 @@ export default function Navbar() {
           <motion.nav
             id="mobile-nav-drawer"
             aria-label="Mobile navigation"
-            initial={{ opacity: 0, y: -12, scale: 0.98 }}
-            animate={{ opacity: 1, y: 0, scale: 1 }}
-            exit={{ opacity: 0, y: -10, scale: 0.98 }}
+            initial={{ opacity: 0, y: -10 }}
+            animate={{ opacity: 1, y: 0 }}
+            exit={{ opacity: 0, y: -8 }}
             transition={{ duration: 0.22, ease: MOTION_EASE }}
-            className="hero-glass-surface pointer-events-auto mx-4 mt-2.5 max-w-[1320px] rounded-2xl p-5 md:hidden"
+            className="pointer-events-auto relative isolate mx-4 mt-2.5 max-w-[1320px] overflow-hidden rounded-2xl p-5 md:hidden"
           >
-            <ul className="flex flex-col gap-1">
+            <span
+              aria-hidden="true"
+              className="mobile-nav-drawer-glass pointer-events-none absolute inset-0 -z-10 rounded-[inherit]"
+            />
+            <ul className="relative z-10 flex flex-col gap-1">
               {NAV_ITEMS.map((item) => {
                 const isActive = activeSection === item.id;
                 return (
@@ -246,13 +250,13 @@ export default function Navbar() {
                       aria-current={isActive ? 'location' : undefined}
                       className={`flex min-h-11 items-center justify-between rounded-xl px-3.5 py-2 font-display text-base font-medium transition-colors ${
                         isActive
-                          ? 'bg-[#232323] text-[#D6D1CE]'
-                          : 'text-[#A09B99] hover:bg-[#232323]/60 hover:text-[#D6D1CE]'
+                          ? 'bg-white/10 text-[#FFFFFF]'
+                          : 'text-white/75 hover:bg-white/[0.06] hover:text-[#FFFFFF]'
                       }`}
                     >
                       <span>{item.label}</span>
                       {isActive && (
-                        <span className="h-1.5 w-1.5 rounded-full bg-[#A09B99]" aria-hidden="true" />
+                        <span className="h-1.5 w-1.5 rounded-full bg-[#FFFFFF]" aria-hidden="true" />
                       )}
                     </a>
                   </li>
