@@ -3749,5 +3749,37 @@ a.contact-reference-detail-value:hover svg {
   .about-social-tooltip {
     transition: none;
   }
+
+  .liquid-metal-fallback {
+    animation: none;
+  }
 }
+
+@keyframes liquid-metal-flow {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.liquid-metal-fallback {
+  background: linear-gradient(
+    115deg,
+    #18191c 0%,
+    #9ca3af 16%,
+    #ffffff 32%,
+    #27272a 48%,
+    #e4e4e7 64%,
+    #ffffff 78%,
+    #18191c 100%
+  );
+  background-size: 300% 300%;
+  animation: liquid-metal-flow 5s ease infinite;
+}
+
 

@@ -7,6 +7,7 @@ import { profile } from '../data/profile';
 import { socialChannels } from '../data/socials';
 import { triggerResumeDownload } from '../utils/resumeExport';
 import SectionSignpost from './SectionSignpost';
+import { LiquidMetalButton } from './ui/liquid-metal-button';
 
 const RIGHT_PROFILE_IDS = [
   { id: 'linkedin', displayLabel: 'LinkedIn' },
@@ -465,23 +466,24 @@ export default function About() {
                   ))}
                 </ul>
 
-                <button
-                  type="button"
+                <LiquidMetalButton
                   onClick={handleDownloadCv}
-                  className="inline-flex h-11 w-full shrink-0 touch-manipulation items-center justify-center gap-2 whitespace-nowrap rounded-full bg-[#D6D1CE] px-5 text-[13px] font-semibold tracking-[-0.01em] text-[#000000] shadow-[0_8px_22px_-8px_rgba(214,209,206,0.35)] transition-all duration-200 hover:-translate-y-0.5 hover:bg-[#EAE6E3] active:scale-[0.98] sm:w-auto min-[960px]:h-9 min-[960px]:px-4 min-[960px]:text-[12px] lg:h-10 lg:px-5 lg:text-[12.5px]"
+                  rim={2.5}
+                  className="h-11 w-full sm:w-auto min-[960px]:h-9 lg:h-10"
+                  innerClassName="px-5 text-[13px] font-semibold tracking-[-0.01em] min-[960px]:px-4 min-[960px]:text-[12px] lg:px-5 lg:text-[12.5px]"
                 >
                   {cvDownloaded ? (
                     <>
-                      <Check className="h-4 w-4 text-[#000000] min-[960px]:h-3.5 min-[960px]:w-3.5" aria-hidden="true" />
+                      <Check className="h-4 w-4 text-[#FFFFFF] min-[960px]:h-3.5 min-[960px]:w-3.5" aria-hidden="true" />
                       <span>CV Saved</span>
                     </>
                   ) : (
                     <>
-                      <FileText className="h-4 w-4 text-[#000000] min-[960px]:h-3.5 min-[960px]:w-3.5" aria-hidden="true" />
+                      <FileText className="h-4 w-4 text-[#FFFFFF] min-[960px]:h-3.5 min-[960px]:w-3.5" aria-hidden="true" />
                       <span>Download CV</span>
                     </>
                   )}
-                </button>
+                </LiquidMetalButton>
               </div>
             </div>
           </div>
