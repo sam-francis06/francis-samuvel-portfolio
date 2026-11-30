@@ -1,7 +1,7 @@
 // From Uiverse.io by wilsondesouza - https://uiverse.io/wilsondesouza/brave-earwig-75
 // MIT License, Copyright (c) PriyanshuGupta28 (Priyanshu Gupta), wilsondesouza (Wilson Souza)
 import { useState } from 'react';
-import { ArrowUpRight, Check, FileText } from 'lucide-react';
+import { ArrowUpRight, Check, FileText, MapPin } from 'lucide-react';
 import { siTryhackme } from 'simple-icons';
 import { profile } from '../data/profile';
 import { socialChannels } from '../data/socials';
@@ -309,27 +309,43 @@ export default function About() {
 
           {/* RIGHT COLUMN: Author Byline, Editorial Headline, Metrics + Sculptural Emblem */}
           <div className="about-details-column @container flex min-h-0 min-w-0 flex-1 flex-col justify-between px-1.5 py-1.5 sm:px-2 min-[960px]:py-2 min-[960px]:pr-2 lg:py-3 lg:pr-4">
-            {/* Top Author Byline */}
-            <div className="flex items-center">
+            {/* Top Author Byline & Quick Context Strip */}
+            <div className="flex flex-wrap items-center justify-between gap-3 border-b border-white/12 pb-3 min-[960px]:pb-2.5 lg:pb-3.5">
               <div className="min-w-0">
-                <p className="about-byline-name font-display text-[14px] font-semibold leading-tight text-[#EAE6E3] lg:text-[14.5px]">
+                <p className="about-byline-name font-display text-[clamp(1.35rem,2vw,1.85rem)] font-bold leading-tight tracking-[-0.025em] text-[#FFFFFF]">
                   {profile.fullName}
                 </p>
-                <p className="mt-0.5 text-[11.5px] text-[#A09B99] lg:text-xs">
-                  {profile.professionalTitle}
+                <p className="mt-0.5 text-[13px] font-medium text-white/75 lg:text-[14px]">
+                  {profile.professionalTitle} · B.Tech IT
                 </p>
+              </div>
+
+              <div className="hidden flex-wrap items-center justify-end gap-2 @min-[500px]:flex">
+                <span className="inline-flex items-center gap-1.5 rounded-full border border-white/15 bg-white/[0.04] px-3 py-1 text-[11.5px] font-medium text-white/85">
+                  <MapPin className="h-3 w-3 text-white/70" aria-hidden="true" />
+                  <span>{profile.location}</span>
+                </span>
+                <span className="inline-flex items-center rounded-full border border-white/15 bg-white/[0.04] px-3 py-1 text-[11.5px] font-medium text-white/85">
+                  {profile.languages.join(' · ')}
+                </span>
+                <span className="hidden items-center rounded-full border border-white/20 bg-white/[0.08] px-3 py-1 text-[11.5px] font-semibold text-[#FFFFFF] xl:inline-flex">
+                  VAPT · SOC · Web
+                </span>
               </div>
             </div>
 
-            {/* Oversized Editorial Tagline */}
+            {/* Oversized Editorial Tagline & Bio */}
             <div className="mt-4 min-[960px]:mt-2">
               <h2
                 id="about-heading"
-                className="font-display text-[clamp(1.65rem,min(3.15vw,5.2vh),3.1rem)] font-medium leading-[1.14] tracking-[-0.03em] text-[#EAE6E3]"
+                className="font-display text-[clamp(1.65rem,min(3vw,4.8vh),2.95rem)] font-medium leading-[1.12] tracking-[-0.03em] text-[#FFFFFF]"
               >
                 Learning security. Testing systems.
                 <br className="hidden sm:inline" /> Sharing what I build.
               </h2>
+              <p className="mt-2.5 hidden max-w-[640px] text-[13px] leading-[1.55] text-white/75 min-[960px]:line-clamp-2 lg:text-[13.5px]">
+                {profile.professionalBio}
+              </p>
             </div>
 
             {/* Middle Split: Container-Aware Responsive CGPA & Achievements Block Left + 3D Glass Emblem Right */}
