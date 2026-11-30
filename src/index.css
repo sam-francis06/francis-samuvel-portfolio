@@ -2068,34 +2068,34 @@ MIT License, Copyright (c) arthur_6104 (Arthur Feltz)
 }
 
 .profiles-art--tryhackme {
-  background: radial-gradient(ellipse at 82% 30%, rgba(114, 170, 126, 0.22), transparent 50%), linear-gradient(145deg, #17251C, #0C100E 76%);
+  background: radial-gradient(ellipse at 82% 30%, rgba(220, 38, 38, 0.24), transparent 50%), linear-gradient(145deg, #251316, #0C090A 76%);
 }
 
 .profiles-art--cylab {
-  background: radial-gradient(ellipse at 78% 28%, rgba(110, 166, 180, 0.24), transparent 48%), linear-gradient(145deg, #182327, #0C1011 76%);
+  background: radial-gradient(ellipse at 78% 28%, rgba(20, 184, 166, 0.24), transparent 48%), linear-gradient(145deg, #112423, #090D0D 76%);
 }
 
 .profiles-art--github {
-  background: radial-gradient(ellipse at 76% 27%, rgba(188, 183, 178, 0.18), transparent 48%), linear-gradient(145deg, #22201F, #0D0C0C 76%);
+  background: radial-gradient(ellipse at 76% 27%, rgba(255, 255, 255, 0.16), transparent 48%), linear-gradient(145deg, #1C1C1F, #0A0A0B 76%);
 }
 
 .profiles-art--credly {
-  background: radial-gradient(ellipse at 78% 28%, rgba(244, 177, 67, 0.2), transparent 48%), linear-gradient(145deg, #292318, #0D0C0C 76%);
+  background: radial-gradient(ellipse at 78% 28%, rgba(255, 122, 26, 0.24), transparent 48%), linear-gradient(145deg, #2B1A0F, #0C0908 76%);
 }
 
 .profiles-art--linkedin {
-  background: radial-gradient(ellipse at 78% 28%, rgba(73, 145, 207, 0.22), transparent 48%), linear-gradient(145deg, #17232D, #0D0C0C 76%);
+  background: radial-gradient(ellipse at 78% 28%, rgba(10, 102, 194, 0.28), transparent 48%), linear-gradient(145deg, #101F33, #080C12 76%);
 }
 
 .profiles-art--hackthebox {
-  background: radial-gradient(ellipse at 78% 28%, rgba(159, 239, 0, 0.17), transparent 48%), linear-gradient(145deg, #202719, #0D0C0C 76%);
+  background: radial-gradient(ellipse at 78% 28%, rgba(159, 239, 0, 0.2), transparent 48%), linear-gradient(145deg, #182311, #090D08 76%);
 }
 
 .profiles-art-index,
 .profiles-art-label {
   position: relative;
   z-index: 1;
-  color: rgba(234, 230, 227, 0.68);
+  color: rgba(255, 255, 255, 0.72);
   font-family: var(--font-mono);
   font-size: 9px;
   letter-spacing: 0.14em;
@@ -2110,24 +2110,24 @@ MIT License, Copyright (c) arthur_6104 (Arthur Feltz)
   width: 68px;
   height: 68px;
   place-items: center;
-  color: #A7C59E;
-  opacity: 0.82;
+  color: #EF4444;
+  opacity: 0.9;
 }
 
 .profiles-art--cylab .profiles-art-mark {
-  color: #93C8D6;
+  color: #2DD4BF;
 }
 
 .profiles-art--github .profiles-art-mark {
-  color: #D6D1CE;
+  color: #FFFFFF;
 }
 
 .profiles-art--credly .profiles-art-mark {
-  color: #F4B143;
+  color: #FF7A1A;
 }
 
 .profiles-art--linkedin .profiles-art-mark {
-  color: #72B7EA;
+  color: #38BDF8;
 }
 
 .profiles-art--hackthebox .profiles-art-mark {
@@ -2505,11 +2505,11 @@ MIT License, Copyright (c) arthur_6104 (Arthur Feltz)
     flex-direction: column;
     padding: 0.45rem;
     overflow: hidden;
-    border: 1px solid rgba(19, 17, 15, 0.45);
+    border: 1px solid rgba(255, 255, 255, 0.18);
     border-radius: 1rem;
     color: var(--print-ink);
     background: var(--print-paper);
-    box-shadow: 0 1.25rem 2rem rgba(0, 0, 0, 0.42), inset 0 1px rgba(255, 255, 255, 0.4);
+    box-shadow: 0 1.25rem 2rem rgba(0, 0, 0, 0.48), inset 0 1px rgba(255, 255, 255, 0.35);
     text-decoration: none;
     transform: translate(calc(-50% + var(--spread-x)), -50%) rotate(var(--spread-angle));
     transform-origin: 50% 78%;
@@ -2520,49 +2520,73 @@ MIT License, Copyright (c) arthur_6104 (Arthur Feltz)
   .profiles-print-card:hover,
   .profiles-print-card:focus-visible {
     z-index: 30 !important;
-    box-shadow: 0 1.5rem 2.5rem rgba(0, 0, 0, 0.58), inset 0 1px rgba(255, 255, 255, 0.58);
+    box-shadow: 0 1.5rem 2.5rem rgba(0, 0, 0, 0.65), inset 0 1px rgba(255, 255, 255, 0.55);
     transform: translate(calc(-50% + var(--spread-x)), calc(-50% - 0.8rem)) rotate(0deg) scale(1.045);
   }
 
   .profiles-print-card:focus-visible {
-    outline: 2px solid #EAE6E3;
+    outline: 2px solid #FFFFFF;
     outline-offset: 4px;
   }
 
   .profiles-print-card--tryhackme {
-    --print-paper: #A9C985;
-    --print-ink: #17241A;
-    --print-mark: #17653C;
+    --print-paper: linear-gradient(155deg, #D9232E 0%, #9E141D 100%);
+    --print-ink: #FFFFFF;
+    --print-mark: #FFFFFF;
+    --print-muted: rgba(255, 255, 255, 0.84);
+    --print-grid: rgba(255, 255, 255, 0.1);
+    --print-orbit: rgba(255, 255, 255, 0.24);
+    --print-arrow-bg: rgba(255, 255, 255, 0.16);
   }
 
   .profiles-print-card--cylab {
-    --print-paper: #78B7C8;
-    --print-ink: #10252A;
-    --print-mark: #154F68;
+    --print-paper: linear-gradient(155deg, #0D9488 0%, #0F5E59 100%);
+    --print-ink: #FFFFFF;
+    --print-mark: #CCFBF1;
+    --print-muted: rgba(255, 255, 255, 0.84);
+    --print-grid: rgba(255, 255, 255, 0.1);
+    --print-orbit: rgba(255, 255, 255, 0.24);
+    --print-arrow-bg: rgba(255, 255, 255, 0.16);
   }
 
   .profiles-print-card--github {
-    --print-paper: #DCD7CF;
-    --print-ink: #211F1C;
-    --print-mark: #272523;
+    --print-paper: linear-gradient(155deg, #FFFFFF 0%, #F4F4F5 100%);
+    --print-ink: #09090B;
+    --print-mark: #18181B;
+    --print-muted: rgba(9, 9, 11, 0.72);
+    --print-grid: rgba(9, 9, 11, 0.08);
+    --print-orbit: rgba(9, 9, 11, 0.18);
+    --print-arrow-bg: rgba(9, 9, 11, 0.07);
   }
 
   .profiles-print-card--credly {
-    --print-paper: #D47A50;
-    --print-ink: #321B12;
-    --print-mark: #612A19;
+    --print-paper: linear-gradient(155deg, #FF7A1A 0%, #F96B07 100%);
+    --print-ink: #140900;
+    --print-mark: #2A1000;
+    --print-muted: rgba(20, 9, 0, 0.78);
+    --print-grid: rgba(20, 9, 0, 0.09);
+    --print-orbit: rgba(20, 9, 0, 0.2);
+    --print-arrow-bg: rgba(255, 255, 255, 0.24);
   }
 
   .profiles-print-card--linkedin {
-    --print-paper: #78A9C7;
-    --print-ink: #12232C;
-    --print-mark: #16466B;
+    --print-paper: linear-gradient(155deg, #0A66C2 0%, #07478A 100%);
+    --print-ink: #FFFFFF;
+    --print-mark: #FFFFFF;
+    --print-muted: rgba(255, 255, 255, 0.84);
+    --print-grid: rgba(255, 255, 255, 0.1);
+    --print-orbit: rgba(255, 255, 255, 0.24);
+    --print-arrow-bg: rgba(255, 255, 255, 0.16);
   }
 
   .profiles-print-card--hackthebox {
-    --print-paper: #C4CC67;
-    --print-ink: #242914;
-    --print-mark: #3B5512;
+    --print-paper: linear-gradient(155deg, #9FEF00 0%, #86CE00 100%);
+    --print-ink: #0B131E;
+    --print-mark: #0B131E;
+    --print-muted: rgba(11, 19, 30, 0.76);
+    --print-grid: rgba(11, 19, 30, 0.09);
+    --print-orbit: rgba(11, 19, 30, 0.2);
+    --print-arrow-bg: rgba(255, 255, 255, 0.28);
   }
 
   .profiles-print-card-art {
@@ -2581,12 +2605,12 @@ MIT License, Copyright (c) arthur_6104 (Arthur Feltz)
   }
 
   .profiles-print-card .profiles-art::before {
-    background-image: linear-gradient(rgba(20, 20, 18, 0.09) 1px, transparent 1px), linear-gradient(90deg, rgba(20, 20, 18, 0.09) 1px, transparent 1px);
+    background-image: linear-gradient(var(--print-grid) 1px, transparent 1px), linear-gradient(90deg, var(--print-grid) 1px, transparent 1px);
   }
 
   .profiles-print-card .profiles-art-index,
   .profiles-print-card .profiles-art-label {
-    color: rgba(20, 20, 18, 0.68);
+    color: var(--print-muted);
   }
 
   .profiles-print-card .profiles-art-mark {
@@ -2605,7 +2629,7 @@ MIT License, Copyright (c) arthur_6104 (Arthur Feltz)
   }
 
   .profiles-print-card .profiles-art-orbit {
-    border-color: rgba(20, 20, 18, 0.18);
+    border-color: var(--print-orbit);
   }
 
   .profiles-print-card-footer {
@@ -2632,8 +2656,8 @@ MIT License, Copyright (c) arthur_6104 (Arthur Feltz)
   }
 
   .profiles-print-card-subtitle {
+    color: var(--print-muted);
     font-size: 0.68rem;
-    opacity: 0.74;
   }
 
   .profiles-print-card-arrow {
@@ -2644,10 +2668,10 @@ MIT License, Copyright (c) arthur_6104 (Arthur Feltz)
     width: 1.6rem;
     height: 1.6rem;
     place-items: center;
-    border: 1px solid rgba(20, 20, 18, 0.2);
+    border: 1px solid var(--print-orbit);
     border-radius: 50%;
     color: var(--print-ink);
-    background: rgba(255, 255, 255, 0.24);
+    background: var(--print-arrow-bg);
     font-size: 0.9rem;
     line-height: 1;
   }
