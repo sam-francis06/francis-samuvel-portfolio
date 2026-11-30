@@ -29,15 +29,15 @@ export function buildResumeText(): string {
   return lines.join('\n');
 }
 
+export const RESUME_PDF_PATH = '/assets/aistudio/Francis_Samuvel_resume_77c603c7.pdf';
+export const RESUME_DOWNLOAD_FILENAME = 'Francis_Samuvel_Resume.pdf';
+
 export function triggerResumeDownload(): void {
-  const content = buildResumeText();
-  const blob = new Blob([content], { type: 'text/plain;charset=utf-8' });
-  const url = URL.createObjectURL(blob);
   const link = document.createElement('a');
-  link.href = url;
-  link.download = 'Francis_Samuvel_CV.txt';
+  link.href = RESUME_PDF_PATH;
+  link.download = RESUME_DOWNLOAD_FILENAME;
+  link.rel = 'noopener noreferrer';
   document.body.appendChild(link);
   link.click();
   document.body.removeChild(link);
-  window.setTimeout(() => URL.revokeObjectURL(url), 1000);
 }
