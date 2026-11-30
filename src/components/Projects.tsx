@@ -142,95 +142,15 @@ export default function Projects({
       onKeyDown={handleSectionKeyDown}
       className="projects-section relative flex h-[100svh] max-h-[100svh] min-h-0 w-full flex-col overflow-hidden bg-[#000000] px-2.5 pt-[clamp(4.5rem,10svh,5.25rem)] pb-2 sm:px-4 sm:pt-[clamp(4.75rem,10svh,5.5rem)] sm:pb-2.5 min-[960px]:p-2.5 sm:min-[960px]:p-3 lg:p-3 min-[960px]:pt-[54px] lg:pt-[56px] min-[960px]:pb-2 lg:pb-2.5"
     >
-      {/* Full-Bleed Ambient Blurred Backdrop Echoing Active Project Artwork */}
-      <div aria-hidden="true" className="pointer-events-none absolute inset-0 overflow-hidden">
-        <AnimatePresence mode="wait">
-          {activeProject && (
-            <motion.img
-              key={`ambient-${activeProject.id}`}
-              src={activeProject.image}
-              alt=""
-              initial={reducedMotion ? false : { opacity: 0 }}
-              animate={{ opacity: 0.34 }}
-              exit={reducedMotion ? undefined : { opacity: 0 }}
-              transition={{ duration: 0.7, ease: MOTION_EASE }}
-              className="h-full w-full scale-110 object-cover blur-[28px] brightness-[0.65] saturate-[0.9]"
-            />
-          )}
-        </AnimatePresence>
-        <div
-          className="absolute inset-0"
-          style={{
-            background:
-              'linear-gradient(180deg, #000000 0%, rgba(0,0,0,0.48) 22%, rgba(0,0,0,0.52) 78%, #000000 100%)',
-          }}
-        />
-        <div
-          className="absolute inset-0"
-          style={{
-            background:
-              'radial-gradient(circle at 50% 48%, transparent 24%, rgba(0,0,0,0.82) 100%)',
-          }}
-        />
-      </div>
-
       <SectionSignpost
         label="PROJECTS"
         className="relative z-10 mx-auto mb-1.5 w-full max-w-[1440px] sm:mb-2 min-[960px]:mb-3.5"
       />
 
-      {/* Main Floating Rounded Cinema Glassmorphism Showcase Window */}
-      <div className="projects-showcase-window relative z-10 mx-auto flex min-h-0 w-full max-w-[1440px] flex-1 flex-col overflow-hidden rounded-[18px] border border-[#EAE6E3]/20 bg-[#070707]/90 shadow-[0_36px_100px_-20px_rgba(0,0,0,0.98),inset_0_1px_0_rgba(248,245,242,0.28),inset_1px_0_0_rgba(234,230,227,0.1)] backdrop-blur-2xl sm:rounded-[22px] min-[960px]:justify-between lg:rounded-[24px]">
-        {/* Upper Cinema Spotlight Stage */}
-        <div className="projects-spotlight-stage relative flex w-full flex-1 min-h-0 flex-col justify-center py-2 sm:py-3 min-[960px]:py-1 lg:py-1.5">
-          {/* Atmospheric Blurred Project Glow Inside Stage */}
-          <AnimatePresence mode="wait">
-            {activeProject && (
-              <motion.div
-                key={`stage-bg-${activeProject.id}`}
-                initial={reducedMotion ? false : { opacity: 0 }}
-                animate={{ opacity: 0.24 }}
-                exit={reducedMotion ? undefined : { opacity: 0 }}
-                transition={{ duration: 0.55, ease: MOTION_EASE }}
-                aria-hidden="true"
-                className="pointer-events-none absolute inset-0"
-              >
-                <img
-                  src={activeProject.image}
-                  alt=""
-                  className="h-full w-full scale-105 object-cover object-center blur-xl brightness-[0.55]"
-                />
-              </motion.div>
-            )}
-          </AnimatePresence>
-
-          {/* Subtle Obsidian Stage Depth Scrims */}
-          <div
-            aria-hidden="true"
-            className="pointer-events-none absolute inset-0"
-            style={{
-              background:
-                'linear-gradient(95deg, rgba(6,6,6,0.96) 0%, rgba(6,6,6,0.88) 46%, rgba(6,6,6,0.68) 100%)',
-            }}
-          />
-          <div
-            aria-hidden="true"
-            className="pointer-events-none absolute inset-0"
-            style={{
-              background:
-                'linear-gradient(180deg, rgba(6,6,6,0.45) 0%, rgba(6,6,6,0.12) 45%, #060606 100%)',
-            }}
-          />
-
-          {/* Subtle Diagonal Specular Glass Sheen */}
-          <div
-            aria-hidden="true"
-            className="pointer-events-none absolute inset-0"
-            style={{
-              background:
-                'linear-gradient(132deg, rgba(255,255,255,0.08) 0%, rgba(255,255,255,0.015) 26%, transparent 52%)',
-            }}
-          />
+      {/* Main Rounded Showcase Window */}
+      <div className="projects-showcase-window relative z-10 mx-auto flex min-h-0 w-full max-w-[1440px] flex-1 flex-col overflow-hidden rounded-[18px] border border-[#232323] bg-[#0B0B0C] shadow-[0_32px_84px_-24px_rgba(0,0,0,0.96)] sm:rounded-[22px] min-[960px]:justify-between lg:rounded-[24px]">
+        {/* Upper Spotlight Stage */}
+        <div className="projects-spotlight-stage relative flex w-full flex-1 min-h-0 flex-col justify-center bg-[#0B0B0C] py-2 sm:py-3 min-[960px]:py-1 lg:py-1.5">
 
           {/* 2-Column Spotlight Stage: Narrative & Contribution (Left 5 cols) + Large Crisp Preview Frame (Right 7 cols) */}
           <div className="projects-spotlight-grid relative z-20 grid min-h-0 grid-cols-1 items-center gap-6 px-5 py-2 sm:px-8 min-[960px]:grid-cols-12 min-[960px]:gap-8 min-[960px]:px-9 lg:gap-10 lg:px-11">
@@ -448,21 +368,7 @@ export default function Projects({
                     />
                     <div
                       aria-hidden="true"
-                      className="absolute inset-0"
-                      style={{
-                        background:
-                          'linear-gradient(180deg, rgba(6,6,6,0.26) 0%, rgba(6,6,6,0.32) 30%, rgba(6,6,6,0.62) 58%, rgba(6,6,6,0.8) 100%)',
-                      }}
-                    />
-
-                    {/* Subtle Cinematic Silver Rim Sheen on Hover */}
-                    <div
-                      aria-hidden="true"
-                      className="pointer-events-none absolute inset-0 rounded-[14px] opacity-0 transition-opacity duration-300 group-hover:opacity-100"
-                      style={{
-                        background:
-                          'linear-gradient(135deg, rgba(244,241,238,0.16) 0%, rgba(234,230,227,0.03) 34%, transparent 62%)',
-                      }}
+                      className="absolute inset-0 bg-[#060606]/45 transition-colors duration-300 group-hover:bg-[#060606]/30"
                     />
 
                     {/* Top-Left Index Mark */}
