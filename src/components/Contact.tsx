@@ -1,5 +1,5 @@
 import { useState, type FormEvent } from 'react';
-import { ArrowUpRight, Check, Copy, Linkedin, Mail, MapPin } from 'lucide-react';
+import { ArrowUpRight, Check, Linkedin, Mail, MapPin } from 'lucide-react';
 import { motion } from 'motion/react';
 import { primaryEmail } from '../data/socials';
 import {
@@ -43,7 +43,6 @@ export default function Contact() {
     subject: string;
     message: string;
   } | null>(null);
-  const [copiedEmail, setCopiedEmail] = useState(false);
 
   const handleSubmit = (event: FormEvent) => {
     event.preventDefault();
@@ -74,16 +73,6 @@ export default function Contact() {
     setEmail('');
     setSubject('');
     setMessage('');
-  };
-
-  const handleCopyEmail = async () => {
-    try {
-      await navigator.clipboard.writeText(primaryEmail);
-      setCopiedEmail(true);
-      window.setTimeout(() => setCopiedEmail(false), 2200);
-    } catch {
-      setCopiedEmail(false);
-    }
   };
 
   const clearNameError = () => {
@@ -130,16 +119,6 @@ export default function Contact() {
                       <span className="contact-reference-detail-value">{value}</span>
                     )}
                   </div>
-                  {label === 'Email' && (
-                    <button
-                      type="button"
-                      onClick={handleCopyEmail}
-                      aria-label={copiedEmail ? 'Email address copied' : 'Copy email address'}
-                      className="contact-reference-copy"
-                    >
-                      {copiedEmail ? <Check aria-hidden="true" /> : <Copy aria-hidden="true" />}
-                    </button>
-                  )}
                 </div>
               ))}
             </div>
