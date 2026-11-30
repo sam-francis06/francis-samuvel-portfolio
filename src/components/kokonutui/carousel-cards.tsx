@@ -71,6 +71,10 @@ export interface CarouselCardsProps {
   onToggleFavorite?: ToggleFavorite;
   /** Called when a card without an `href` is clicked or activated. */
   onSelect?: (item: RailItem) => void;
+  /** Card frame aspect orientation. Defaults to portrait. */
+  cardOrientation?: "portrait" | "landscape";
+  /** How card images fit within the frame. Defaults to cover. */
+  imageFit?: "cover" | "contain";
   className?: string;
 }
 
@@ -173,9 +177,9 @@ const DEFAULT_ITEMS: RailItem[] = [
  */
 const RAIL_CSS = `
 @keyframes kokonutui-rail-tilt {
-  0% { transform: perspective(900px) translateZ(-180px) rotateY(-14deg); }
-  50% { transform: perspective(900px) translateZ(0) rotateY(0deg); }
-  100% { transform: perspective(900px) translateZ(-180px) rotateY(14deg); }
+  0% { transform: perspective(1000px) translateZ(-120px) rotateY(-10deg); }
+  50% { transform: perspective(1000px) translateZ(0) rotateY(0deg); }
+  100% { transform: perspective(1000px) translateZ(-120px) rotateY(10deg); }
 }
 @keyframes kokonutui-rail-parallax {
   from { transform: translate3d(calc(var(--rail-depth) * -1), 0, 0); }
@@ -632,8 +636,19 @@ const FavoriteButton = ({
 /* Card                                                               */
 /* ------------------------------------------------------------------ */
 
-const CardDetails = ({ item }: { item: RailItem }) => (
+const CardDetails = ({
+  item,
+  showInlineBadge = false,
+}: {
+  item: RailItem;
+  showInlineBadge?: boolean;
+}) => (
   <div className="kokonutui-rail-details mt-2 flex items-center gap-1.5 text-xs">
+    {showInlineBadge && item.badge && (
+      <span className="shrink-0 rounded-full border border-white/15 bg-white/10 px-2 py-0.5 font-medium text-[10.5px] text-zinc-200">
+        {item.badge}
+      </span>
+    )}
     {item.rating !== undefined && (
       <span className="flex items-center gap-0.5 text-zinc-900 tabular-nums dark:text-zinc-100">
         <Star aria-hidden="true" className="size-3 fill-current" />
@@ -665,33 +680,65 @@ const RailCard = ({
   saved,
   onToggleSaved,
   onSelect,
+  cardOrientation = "portrait",
+  imageFit = "cover",
 }: {
   item: RailItem;
   saved: boolean;
   onToggleSaved: (id: string) => void;
   onSelect?: (item: RailItem) => void;
-}) => (
+  cardOrientation?: "portrait" | "landscape";
+  imageFit?: "cover" | "contain";
+}) => {
+  const isContain = imageFit === "contain";
+  const isLandscape = cardOrientation === "landscape";
+
+  return (
   <li className="kokonutui-rail-card w-(--rail-card) flex-none snap-center">
     <div className="kokonutui-rail-tilt group/rail-card relative">
-      <div className="relative aspect-[4/5] overflow-hidden rounded-2xl bg-zinc-200 ring-zinc-900 ring-offset-2 ring-offset-white group-has-[[data-rail-link]:focus-visible]/rail-card:ring-2 dark:bg-zinc-800 dark:ring-zinc-100 dark:ring-offset-zinc-950">
+      <div
+        className={cn(
+          "relative overflow-hidden rounded-2xl ring-zinc-900 ring-offset-2 ring-offset-white group-has-[[data-rail-link]:focus-visible]/rail-card:ring-2 dark:ring-zinc-100 dark:ring-offset-zinc-950",
+          isLandscape ? "aspect-[7/5]" : "aspect-[4/5]",
+          isContain
+            ? "border border-white/15 bg-[#0C0C0E] p-2 sm:p-2.5"
+            : "bg-zinc-200 dark:bg-zinc-800"
+        )}
+      >
         {item.image ? (
-          <div className={cn(LAYER_CLASS, "[--rail-depth:8%]")}>
-            {/* biome-ignore lint/performance/noImgElement: a plain img keeps the component free of next/image config */}
-            <img
-              alt={item.imageAlt ?? ""}
-              className="h-full w-full object-cover object-center"
-              decoding="async"
-              draggable={false}
-              height={500}
-              loading="lazy"
-              src={item.image}
-              width={520}
-            />
-          </div>
+          isContain ? (
+            <div className="relative flex h-full w-full items-center justify-center overflow-hidden rounded-xl bg-[#09090B]">
+              {/* biome-ignore lint/performance/noImgElement: a plain img keeps the component free of next/image config */}
+              <img
+                alt={item.imageAlt ?? ""}
+                className="h-full w-full object-contain object-center"
+                decoding="async"
+                draggable={false}
+                height={500}
+                loading="lazy"
+                src={item.image}
+                width={700}
+              />
+            </div>
+          ) : (
+            <div className={cn(LAYER_CLASS, "[--rail-depth:8%]")}>
+              {/* biome-ignore lint/performance/noImgElement: a plain img keeps the component free of next/image config */}
+              <img
+                alt={item.imageAlt ?? ""}
+                className="h-full w-full object-cover object-center"
+                decoding="async"
+                draggable={false}
+                height={500}
+                loading="lazy"
+                src={item.image}
+                width={520}
+              />
+            </div>
+          )
         ) : (
           <Scene scene={item.scene ?? "mountains"} />
         )}
-        {item.badge && (
+        {item.badge && !isContain && (
           <span className="absolute top-3 left-3 rounded-md bg-white px-1.5 py-0.5 font-medium text-[11px] text-zinc-900 shadow-sm dark:bg-zinc-950 dark:text-zinc-100">
             {item.badge}
           </span>
@@ -730,11 +777,12 @@ const RailCard = ({
         <p className="truncate text-xs text-zinc-500 dark:text-zinc-400">
           {item.location}
         </p>
-        <CardDetails item={item} />
+        <CardDetails item={item} showInlineBadge={isContain} />
       </div>
     </div>
   </li>
-);
+  );
+};
 
 /* ------------------------------------------------------------------ */
 /* Momentum: drag, project, spring to a card, rubber-band at the ends. */
@@ -1199,6 +1247,8 @@ export default function CarouselCards({
   defaultFavorites = [],
   onToggleFavorite,
   onSelect,
+  cardOrientation = "portrait",
+  imageFit = "cover",
   className,
 }: CarouselCardsProps) {
   const shouldLoop = loop && items.length > 1;
@@ -1238,7 +1288,9 @@ export default function CarouselCards({
       aria-label={title}
       aria-roledescription="carousel"
       className={cn(
-        "@container/rail w-full py-4 @3xl/rail:[--rail-card:16rem] @md/rail:[--rail-card:15rem] [--rail-card:13.5rem]",
+        cardOrientation === "landscape"
+          ? "@container/rail w-full py-4 @3xl/rail:[--rail-card:24rem] @md/rail:[--rail-card:21rem] [--rail-card:clamp(16.5rem,78vw,22rem)]"
+          : "@container/rail w-full py-4 @3xl/rail:[--rail-card:16rem] @md/rail:[--rail-card:15rem] [--rail-card:13.5rem]",
         className
       )}
     >
@@ -1294,6 +1346,8 @@ export default function CarouselCards({
         >
           {renderedItems.map((item, index) => (
             <RailCard
+              cardOrientation={cardOrientation}
+              imageFit={imageFit}
               item={item}
               key={`${index}-${item.id}`}
               onSelect={onSelect}

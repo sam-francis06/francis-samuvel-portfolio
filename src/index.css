@@ -1913,7 +1913,7 @@ MIT License, Copyright (c) arthur_6104 (Arthur Feltz)
   }
 
   .certifications-carousel {
-    --rail-card: clamp(12.5rem, 15.5vw, 14.25rem);
+    --rail-card: clamp(19rem, min(28vw, 44svh), 26.5rem);
     padding-top: 0;
     padding-bottom: 0;
   }
@@ -1956,8 +1956,6 @@ MIT License, Copyright (c) arthur_6104 (Arthur Feltz)
 
   .certifications-carousel > section > ul {
     gap: 1.75rem;
-    padding-inline-start: clamp(15rem, 25cqw, 22rem);
-    padding-inline-end: 2rem;
   }
 
   .certifications-carousel .kokonutui-rail-card h3 {

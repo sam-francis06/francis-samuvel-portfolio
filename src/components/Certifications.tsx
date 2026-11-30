@@ -32,8 +32,10 @@ export default function Certifications({ certificates }: CertificationsProps) {
         <SectionSignpost label="CERTIFICATIONS" className="certifications-signpost mb-10 sm:mb-12" />
         <h2 id="certifications-heading" className="sr-only">Certifications</h2>
         <CarouselCards
+          cardOrientation="landscape"
           className="dark certifications-carousel"
           eyebrow={`${certificates.length} verified credentials`}
+          imageFit="contain"
           items={items}
           loop
           title="Certifications"
