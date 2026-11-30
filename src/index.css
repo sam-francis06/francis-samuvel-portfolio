@@ -2938,22 +2938,22 @@ a.contact-reference-detail-value:hover svg {
   align-items: center;
   justify-content: center;
   gap: 0.55rem;
-  border: 1px solid #A09B99;
+  border: 1px solid #FFFFFF;
   border-radius: 0.5rem;
   padding: 0.58rem 1rem;
-  background: linear-gradient(135deg, #A09B99, #766F69);
-  box-shadow: 0 5px 16px rgba(160, 155, 153, 0.16);
-  color: #080808;
+  background: #FFFFFF;
+  box-shadow: 0 5px 18px rgba(255, 255, 255, 0.18);
+  color: #000000;
   font-size: 0.82rem;
   font-weight: 600;
   line-height: 1;
   text-decoration: none;
-  transition: transform 160ms ease, box-shadow 160ms ease, filter 160ms ease;
+  transition: transform 160ms ease, box-shadow 160ms ease, background-color 160ms ease;
 }
 
 .contact-reference-submit:hover {
-  box-shadow: 0 9px 22px rgba(160, 155, 153, 0.24);
-  filter: brightness(1.04);
+  background: #F4F4F5;
+  box-shadow: 0 9px 24px rgba(255, 255, 255, 0.28);
   transform: translateY(-1px);
 }
 
@@ -2961,7 +2961,7 @@ a.contact-reference-detail-value:hover svg {
 .contact-reference-secondary:focus-visible,
 .contact-reference-copy:focus-visible,
 .contact-reference-detail-value:focus-visible {
-  outline: 3px solid rgba(214, 209, 206, 0.38);
+  outline: 3px solid rgba(255, 255, 255, 0.45);
   outline-offset: 3px;
 }
 
