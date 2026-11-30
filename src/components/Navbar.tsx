@@ -230,12 +230,8 @@ export default function Navbar() {
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -8 }}
             transition={{ duration: 0.22, ease: MOTION_EASE }}
-            className="pointer-events-auto relative isolate mx-4 mt-2.5 max-w-[1320px] overflow-hidden rounded-2xl p-5 md:hidden"
+            className="mobile-nav-drawer-glass pointer-events-auto relative mx-4 mt-2.5 max-w-[1320px] rounded-2xl p-5 md:hidden"
           >
-            <span
-              aria-hidden="true"
-              className="mobile-nav-drawer-glass pointer-events-none absolute inset-0 -z-10 rounded-[inherit]"
-            />
             <ul className="relative z-10 flex flex-col gap-1">
               {NAV_ITEMS.map((item) => {
                 const isActive = activeSection === item.id;
