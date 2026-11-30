@@ -1,7 +1,11 @@
+/*
+ * Uses AI Loader adapted from Uiverse.io by andrew-manzyk - https://uiverse.io/andrew-manzyk/young-walrus-64
+ * MIT License, Copyright (c) andrew-manzyk (Andrew Manzyk)
+ */
 import { useEffect, useState } from 'react';
 import { AnimatePresence, motion } from 'motion/react';
 import { MOTION_EASE } from '../animations/motionConfig';
-import { profile } from '../data/profile';
+import { AiLoader } from './ui/ai-loader';
 
 interface PreloaderProps {
   skip: boolean;
@@ -21,7 +25,7 @@ export default function Preloader({ skip, onComplete }: PreloaderProps) {
     const timer = window.setTimeout(() => {
       setVisible(false);
       onComplete();
-    }, 850);
+    }, 1350);
 
     return () => window.clearTimeout(timer);
   }, [skip, onComplete]);
@@ -41,25 +45,12 @@ export default function Preloader({ skip, onComplete }: PreloaderProps) {
           role="status"
         >
           <motion.div
-            initial={{ opacity: 0, y: 14 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.45, ease: MOTION_EASE }}
-            className="flex flex-col items-center gap-4 text-center"
+            initial={{ opacity: 0, scale: 0.94 }}
+            animate={{ opacity: 1, scale: 1 }}
+            transition={{ duration: 0.35, ease: MOTION_EASE }}
+            className="flex flex-col items-center justify-center"
           >
-            <span className="font-display text-4xl font-bold tracking-tight text-[#A09B99] sm:text-5xl">
-              {profile.brandName}
-            </span>
-            <span className="font-mono text-xs tracking-[0.22em] text-[#766F69]">
-              {profile.brandMessage}
-            </span>
-            <div className="mt-2 h-px w-40 overflow-hidden bg-[#232323]">
-              <motion.div
-                initial={{ scaleX: 0 }}
-                animate={{ scaleX: 1 }}
-                transition={{ duration: 0.72, ease: MOTION_EASE }}
-                className="h-full w-full origin-left bg-gradient-to-r from-[#766F69] to-[#A09B99]"
-              />
-            </div>
+            <AiLoader />
           </motion.div>
         </motion.div>
       )}
