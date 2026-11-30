@@ -26,10 +26,10 @@ export default function Certifications({ certificates }: CertificationsProps) {
     <section
       id="certifications"
       aria-labelledby="certifications-heading"
-      className="certifications-section relative bg-[#000000] pb-24 pt-20 sm:pb-28 sm:pt-24 lg:pb-32 lg:pt-24"
+      className="certifications-section relative bg-[#000000] pb-14 pt-[4.75rem] sm:pb-20 sm:pt-24 lg:pb-32 lg:pt-24"
     >
-      <div className="mx-auto max-w-[1320px] px-5 sm:px-8 lg:px-10">
-        <SectionSignpost label="CERTIFICATIONS" className="certifications-signpost mb-10 sm:mb-12" />
+      <div className="mx-auto max-w-[1320px] px-0 sm:px-8 lg:px-10">
+        <SectionSignpost label="CERTIFICATIONS" className="certifications-signpost mb-5 px-4 sm:mb-8 sm:px-0" />
         <h2 id="certifications-heading" className="sr-only">Certifications</h2>
         <CarouselCards
           cardOrientation="landscape"

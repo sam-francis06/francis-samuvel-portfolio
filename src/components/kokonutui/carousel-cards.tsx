@@ -661,7 +661,7 @@ const CardDetails = ({
       </span>
     )}
     {item.dates && (
-      <span className="truncate text-zinc-500 dark:text-zinc-400">
+      <span className="truncate text-zinc-500 dark:text-white/70">
         · {item.dates}
       </span>
     )}
@@ -751,7 +751,7 @@ const RailCard = ({
       </div>
 
       <div className="px-0.5 pt-3">
-        <h3 className="truncate font-medium text-sm text-zinc-900 tracking-tight dark:text-zinc-100">
+        <h3 className="truncate font-semibold text-base text-zinc-900 tracking-tight dark:text-[#FFFFFF]">
           {/* The link is stretched over the card; the heart sits above it. */}
           {/* Without an href this is a button: a bare "#" link would navigate. */}
           {item.href ? (
@@ -774,7 +774,7 @@ const RailCard = ({
             </button>
           )}
         </h3>
-        <p className="truncate text-xs text-zinc-500 dark:text-zinc-400">
+        <p className="mt-0.5 truncate text-xs text-zinc-500 dark:text-white/75">
           {item.location}
         </p>
         <CardDetails item={item} showInlineBadge={isContain} />
@@ -1237,7 +1237,7 @@ function useMomentumRail(
 
 // `aria-disabled` rather than `disabled` at the ends, so focus stays put.
 const ARROW_CLASS =
-  "grid size-8 cursor-pointer place-items-center rounded-full border border-oklch(0.922 0 0) border-zinc-200 bg-white text-zinc-900 transition-[background-color,opacity] duration-150 ease-out hover:bg-zinc-100 focus-visible:outline-2 focus-visible:outline-zinc-900 focus-visible:outline-offset-2 aria-disabled:cursor-default aria-disabled:opacity-40 aria-disabled:hover:bg-white dark:border-zinc-800 dark:bg-zinc-950 dark:text-zinc-100 dark:aria-disabled:hover:bg-zinc-950 dark:focus-visible:outline-zinc-100 dark:hover:bg-zinc-900 dark:border-oklch(1 0 0 / 10%)";
+  "grid size-9 cursor-pointer place-items-center rounded-full border border-zinc-200 bg-white text-zinc-900 transition-[background-color,border-color,opacity] duration-150 ease-out hover:bg-zinc-100 focus-visible:outline-2 focus-visible:outline-zinc-900 focus-visible:outline-offset-2 aria-disabled:cursor-default aria-disabled:opacity-40 aria-disabled:hover:bg-white dark:border-white/20 dark:bg-[#111113] dark:text-[#FFFFFF] dark:aria-disabled:hover:bg-[#111113] dark:focus-visible:outline-white dark:hover:border-white/40 dark:hover:bg-[#1E1E22]";
 
 export default function CarouselCards({
   items = DEFAULT_ITEMS,
@@ -1289,22 +1289,22 @@ export default function CarouselCards({
       aria-roledescription="carousel"
       className={cn(
         cardOrientation === "landscape"
-          ? "@container/rail w-full py-4 @3xl/rail:[--rail-card:24rem] @md/rail:[--rail-card:21rem] [--rail-card:clamp(16.5rem,78vw,22rem)]"
+          ? "@container/rail w-full py-4 @3xl/rail:[--rail-card:24rem] @md/rail:[--rail-card:21rem] [--rail-card:min(80vw,22.5rem)]"
           : "@container/rail w-full py-4 @3xl/rail:[--rail-card:16rem] @md/rail:[--rail-card:15rem] [--rail-card:13.5rem]",
         className
       )}
     >
       <div className="mb-2 flex items-end justify-between gap-4 px-4">
         <div className="min-w-0">
-          <p className="text-xs text-zinc-500 dark:text-zinc-400">{eyebrow}</p>
-          <h2 className="truncate font-semibold text-lg text-zinc-900 tracking-tight dark:text-zinc-100">
+          <p className="text-xs text-zinc-500 dark:text-white/70">{eyebrow}</p>
+          <h2 className="truncate font-bold text-xl text-zinc-900 tracking-tight dark:text-[#FFFFFF]">
             {title}
           </h2>
         </div>
         <div className="flex shrink-0 items-center gap-2">
           <span
             aria-live="polite"
-            className="mr-1 text-xs text-zinc-500 tabular-nums dark:text-zinc-400"
+            className="mr-1 text-xs text-zinc-500 tabular-nums dark:text-white/75"
           >
             <span className="sr-only">Card </span>
             {String(active + 1).padStart(2, "0")}
