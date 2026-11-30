@@ -920,8 +920,6 @@ MIT License, Copyright (c) arthur_6104 (Arthur Feltz)
   .about-footer-actions > button {
     width: auto;
     height: 2.25rem;
-    padding-inline: 0.7rem;
-    font-size: 11px;
   }
 }
 
@@ -3750,16 +3748,25 @@ a.contact-reference-detail-value:hover svg {
 
 @media (max-width: 639px) {
   .about-footer-actions {
-    flex-wrap: wrap;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
   }
 
   .about-social-list {
-    gap: clamp(0.25rem, 1.8vw, 0.45rem);
+    gap: clamp(0.25rem, 1.5vw, 0.45rem);
   }
 
   .about-social-link {
-    width: clamp(2rem, 10vw, 2.375rem);
-    height: clamp(2rem, 10vw, 2.375rem);
+    width: clamp(2rem, 8.8vw, 2.35rem);
+    height: clamp(2rem, 8.8vw, 2.35rem);
+  }
+
+  .about-social-link > svg {
+    width: 0.95rem;
+    height: 0.95rem;
   }
 }
 

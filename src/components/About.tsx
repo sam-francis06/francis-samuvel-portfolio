@@ -462,8 +462,8 @@ export default function About() {
 
             {/* Bottom Profile Links & Download CV Bar */}
             <div className="mt-5 border-t border-[#232323]/80 pt-4 md:mt-3 lg:pt-4">
-              <div className="about-footer-actions flex flex-col gap-3.5 sm:flex-row sm:items-center sm:justify-between sm:gap-3">
-                <ul className="about-social-list">
+              <div className="about-footer-actions flex flex-row flex-nowrap items-center justify-between gap-2 sm:gap-3">
+                <ul className="about-social-list shrink-0">
                   {rightProfileLinks.map((item) => (
                     <li key={item.id} className="about-social-item" data-social={item.id}>
                       <a
@@ -485,17 +485,17 @@ export default function About() {
                 <LiquidMetalButton
                   onClick={handleDownloadCv}
                   rim={2.5}
-                  className="h-11 w-full sm:w-auto min-[960px]:h-9 lg:h-10"
-                  innerClassName="px-5 text-[13px] font-semibold tracking-[-0.01em] min-[960px]:px-4 min-[960px]:text-[12px] lg:px-5 lg:text-[12.5px]"
+                  className="h-9 w-auto shrink-0 sm:h-10 min-[960px]:h-9 lg:h-10"
+                  innerClassName="px-3 text-[11.5px] font-semibold tracking-[-0.01em] sm:px-5 sm:text-[13px] min-[960px]:px-4 min-[960px]:text-[12px] lg:px-5 lg:text-[12.5px]"
                 >
                   {cvDownloaded ? (
                     <>
-                      <Check className="h-4 w-4 text-[#FFFFFF] min-[960px]:h-3.5 min-[960px]:w-3.5" aria-hidden="true" />
+                      <Check className="h-3.5 w-3.5 text-[#FFFFFF] sm:h-4 sm:w-4 min-[960px]:h-3.5 min-[960px]:w-3.5" aria-hidden="true" />
                       <span>CV Saved</span>
                     </>
                   ) : (
                     <>
-                      <FileText className="h-4 w-4 text-[#FFFFFF] min-[960px]:h-3.5 min-[960px]:w-3.5" aria-hidden="true" />
+                      <FileText className="h-3.5 w-3.5 text-[#FFFFFF] sm:h-4 sm:w-4 min-[960px]:h-3.5 min-[960px]:w-3.5" aria-hidden="true" />
                       <span>Download CV</span>
                     </>
                   )}
