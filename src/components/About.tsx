@@ -285,20 +285,20 @@ export default function About() {
               </p>
 
               <div className="about-profile-cta mt-3 flex flex-nowrap items-center justify-start gap-2.5 border-t border-[#EAE6E3]/14 pt-3 min-[960px]:mt-2.5 min-[960px]:gap-2 min-[960px]:pt-2.5 lg:mt-3 lg:pt-3">
-                {/* Paired Circular Arrow + Primary Silver Pill CTA */}
+                {/* Paired Circular Arrow + Primary White Pill CTA */}
                 <div className="inline-flex shrink-0 items-center gap-2 min-[960px]:gap-1.5">
                   <button
                     type="button"
                     onClick={scrollToContact}
                     aria-label="Go to contact section"
-                    className="inline-flex h-11 w-11 shrink-0 touch-manipulation items-center justify-center rounded-full bg-[#D6D1CE] text-[#000000] transition-all duration-200 hover:scale-105 hover:bg-[#EAE6E3] active:scale-95 min-[960px]:h-8 min-[960px]:w-8 lg:h-9 lg:w-9"
+                    className="inline-flex h-11 w-11 shrink-0 cursor-pointer touch-manipulation items-center justify-center rounded-full bg-[#FFFFFF] text-[#000000] shadow-[0_4px_14px_rgba(255,255,255,0.18)] transition-all duration-200 hover:scale-105 hover:bg-[#F4F4F5] active:scale-95 min-[960px]:h-8 min-[960px]:w-8 lg:h-9 lg:w-9"
                   >
                     <ArrowUpRight className="h-4 w-4 min-[960px]:h-3.5 min-[960px]:w-3.5 lg:h-4 lg:w-4" aria-hidden="true" />
                   </button>
                   <button
                     type="button"
                     onClick={scrollToContact}
-                    className="inline-flex h-11 shrink-0 touch-manipulation items-center justify-center whitespace-nowrap rounded-full bg-[#D6D1CE] px-5 text-[13px] font-semibold tracking-[-0.01em] text-[#000000] transition-all duration-200 hover:bg-[#EAE6E3] active:scale-[0.98] min-[960px]:h-8 min-[960px]:px-3.5 min-[960px]:text-[12px] lg:h-9 lg:px-4 lg:text-[12.5px]"
+                    className="inline-flex h-11 shrink-0 cursor-pointer touch-manipulation items-center justify-center whitespace-nowrap rounded-full bg-[#FFFFFF] px-5 text-[13px] font-semibold tracking-[-0.01em] text-[#000000] shadow-[0_4px_14px_rgba(255,255,255,0.18)] transition-all duration-200 hover:bg-[#F4F4F5] active:scale-[0.98] min-[960px]:h-8 min-[960px]:px-3.5 min-[960px]:text-[12px] lg:h-9 lg:px-4 lg:text-[12.5px]"
                   >
                     Let&apos;s talk
                   </button>
