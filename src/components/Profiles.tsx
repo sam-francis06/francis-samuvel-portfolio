@@ -265,7 +265,7 @@ export default function Profiles() {
         <div className="profiles-mobile-stack">
           <CardStack
             cards={profileCards}
-            accent="#A7C59E"
+            accent="#FFFFFF"
             actionLabel="Open public profile ↗"
             onAction={openProfile}
             className="profiles-card-stack"

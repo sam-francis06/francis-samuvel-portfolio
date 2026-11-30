@@ -860,7 +860,7 @@ function DeckDetails({
   return (
     <motion.div
       animate={{ opacity: 1 }}
-      className="profiles-stack-overlay absolute inset-0 z-[2000] flex items-center justify-center p-3"
+      className="profiles-stack-overlay fixed inset-0 z-[2000] flex items-center justify-center p-4"
       exit={{ opacity: 0 }}
       initial={{ opacity: 0 }}
       onClick={(event) => {
@@ -873,14 +873,14 @@ function DeckDetails({
       <motion.div
         aria-label={card.title}
         aria-modal="true"
-        className="profiles-stack-dialog relative flex max-h-full w-full max-w-sm flex-col overflow-hidden rounded-2xl border p-2 shadow-[0_24px_48px_-12px_rgb(0_0_0/0.8)]"
+        className="profiles-stack-dialog relative flex w-full max-w-[22.5rem] flex-col rounded-2xl border p-2.5 shadow-[0_24px_48px_-12px_rgb(0_0_0/0.85)] sm:max-w-sm"
         layoutDependency={openId}
         layoutId={`deck-${card.id}`}
         role="dialog"
         transition={LAYOUT_SPRING}
       >
         <motion.div
-          className="relative aspect-[2/1] w-full shrink-0 overflow-hidden rounded-xl"
+          className="relative aspect-[2.1/1] w-full shrink-0 overflow-hidden rounded-xl"
           layoutDependency={openId}
           layoutId={`deck-art-${card.id}`}
           transition={LAYOUT_SPRING}
@@ -889,13 +889,13 @@ function DeckDetails({
         </motion.div>
         <motion.div
           animate={{ opacity: 1, y: 0 }}
-          className="profiles-stack-dialog-body min-h-0 flex-1 px-2 pt-3 pb-1"
+          className="profiles-stack-dialog-body px-1.5 pt-3 pb-1"
           exit={{ opacity: 0, transition: { duration: 0.1 } }}
           initial={{ opacity: 0, y: 6 }}
           transition={{ duration: 0.25, delay: 0.08, ease: EASE_OUT }}
         >
           <div className="flex items-baseline justify-between gap-3">
-            <h3 className="profiles-stack-dialog-title font-medium text-base">
+            <h3 className="profiles-stack-dialog-title font-semibold text-base text-[#FFFFFF]">
               {card.title}
             </h3>
             {card.price && (
@@ -904,10 +904,10 @@ function DeckDetails({
               </span>
             )}
           </div>
-          <p className="profiles-stack-dialog-subtitle text-xs">
+          <p className="profiles-stack-dialog-subtitle mt-0.5 text-xs">
             {card.subtitle}
           </p>
-          <p className="profiles-stack-dialog-description mt-2 text-sm leading-relaxed">
+          <p className="profiles-stack-dialog-description mt-2 text-[13px] leading-relaxed">
             {card.description}
           </p>
           <dl className="profiles-stack-specs mt-3 grid grid-cols-3 gap-px overflow-hidden rounded-lg border">
@@ -919,14 +919,14 @@ function DeckDetails({
                 <dt className="profiles-stack-spec-label text-[11px]">
                   {spec.label}
                 </dt>
-                <dd className="profiles-stack-spec-value truncate text-xs">
+                <dd className="profiles-stack-spec-value truncate text-xs font-medium">
                   {spec.value}
                 </dd>
               </div>
             ))}
           </dl>
           <button
-            className="profiles-stack-action mt-3 h-10 w-full rounded-lg bg-[var(--deck-accent)] font-medium text-sm text-[#080908] transition-[filter] duration-150 ease-out hover:brightness-110 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#A7C59E] focus-visible:ring-offset-2 active:brightness-95"
+            className="profiles-stack-action mt-3 h-10 w-full cursor-pointer rounded-lg bg-[var(--deck-accent)] font-semibold text-sm text-[#000000] transition-[filter,transform] duration-150 ease-out hover:brightness-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-black active:scale-[0.99]"
             onClick={() => onAction?.(card)}
             type="button"
           >

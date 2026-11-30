@@ -1998,29 +1998,25 @@ MIT License, Copyright (c) arthur_6104 (Arthur Feltz)
 }
 
 .profiles-stack-dialog-body {
-  min-height: 0;
-  flex: 1 1 auto;
-  overflow: hidden;
-  padding: 0.55rem 0.45rem 0.25rem;
+  flex: 0 0 auto;
+  overflow: visible;
+  padding: 0.7rem 0.4rem 0.25rem;
 }
 
 .profiles-stack-dialog-description {
-  display: -webkit-box;
-  overflow: hidden;
-  -webkit-box-orient: vertical;
-  -webkit-line-clamp: 2;
-  line-height: 1.35;
-  margin-top: 0.35rem;
+  overflow: visible;
+  line-height: 1.45;
+  margin-top: 0.4rem;
 }
 
 .profiles-stack-specs {
-  margin-top: 0.5rem;
+  margin-top: 0.65rem;
   border-color: rgba(234, 230, 227, 0.14);
   background: rgba(234, 230, 227, 0.12);
 }
 
 .profiles-stack-spec {
-  padding: 0.35rem 0.45rem;
+  padding: 0.4rem 0.5rem;
   background: #151413;
 }
 
@@ -2029,10 +2025,11 @@ MIT License, Copyright (c) arthur_6104 (Arthur Feltz)
 }
 
 .profiles-stack-action {
-  height: 2.25rem;
-  margin-top: 0.5rem;
-  color: #11130F;
-  font-weight: 700;
+  min-height: 2.5rem;
+  height: 2.5rem;
+  margin-top: 0.75rem;
+  color: #000000;
+  font-weight: 600;
 }
 
 .profiles-stack-close {
