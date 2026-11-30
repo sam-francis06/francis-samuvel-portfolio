@@ -485,8 +485,8 @@ export default function About() {
                 <LiquidMetalButton
                   onClick={handleDownloadCv}
                   rim={2.5}
-                  className="h-9 w-auto shrink-0 sm:h-10 min-[960px]:h-9 lg:h-10"
-                  innerClassName="px-3 text-[11.5px] font-semibold tracking-[-0.01em] sm:px-5 sm:text-[13px] min-[960px]:px-4 min-[960px]:text-[12px] lg:px-5 lg:text-[12.5px]"
+                  className="about-download-cv-btn h-9 w-auto shrink-0 sm:h-10 min-[960px]:h-9 lg:h-10"
+                  innerClassName="about-download-cv-inner px-3 text-[11.5px] font-semibold tracking-[-0.01em] sm:px-5 sm:text-[13px] min-[960px]:px-4 min-[960px]:text-[12px] lg:px-5 lg:text-[12.5px]"
                 >
                   {cvDownloaded ? (
                     <>
