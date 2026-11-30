@@ -132,7 +132,7 @@ export default function Navbar() {
           <div
             className={`flex h-12 items-center rounded-b-[20px] px-5 transition-colors duration-300 sm:h-[52px] sm:rounded-b-[24px] sm:px-8 lg:px-11 ${
               scrolled
-                ? 'bg-[#0D0C0C]'
+                ? 'bg-[#000000] md:bg-[#0D0C0C]'
                 : 'bg-[#000000] shadow-[inset_0_-1px_0_rgba(160,155,153,0.14)]'
             }`}
           >
