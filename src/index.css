@@ -2110,20 +2110,20 @@ MIT License, Copyright (c) arthur_6104 (Arthur Feltz)
   width: 68px;
   height: 68px;
   place-items: center;
-  color: #EF4444;
-  opacity: 0.9;
+  color: #DC2626;
+  opacity: 0.85;
 }
 
 .profiles-art--cylab .profiles-art-mark {
-  color: #2DD4BF;
+  color: #14B8A6;
 }
 
 .profiles-art--github .profiles-art-mark {
-  color: #FFFFFF;
+  color: #E4E4E7;
 }
 
 .profiles-art--credly .profiles-art-mark {
-  color: #FF7A1A;
+  color: #EA580C;
 }
 
 .profiles-art--linkedin .profiles-art-mark {
@@ -2131,7 +2131,7 @@ MIT License, Copyright (c) arthur_6104 (Arthur Feltz)
 }
 
 .profiles-art--hackthebox .profiles-art-mark {
-  color: #9FEF00;
+  color: #84CC16;
 }
 
 .profiles-art-mark svg {
@@ -2505,11 +2505,11 @@ MIT License, Copyright (c) arthur_6104 (Arthur Feltz)
     flex-direction: column;
     padding: 0.45rem;
     overflow: hidden;
-    border: 1px solid rgba(255, 255, 255, 0.18);
+    border: 1px solid rgba(255, 255, 255, 0.12);
     border-radius: 1rem;
     color: var(--print-ink);
     background: var(--print-paper);
-    box-shadow: 0 1.25rem 2rem rgba(0, 0, 0, 0.48), inset 0 1px rgba(255, 255, 255, 0.35);
+    box-shadow: 0 1.25rem 2rem rgba(0, 0, 0, 0.55), inset 0 1px rgba(255, 255, 255, 0.2);
     text-decoration: none;
     transform: translate(calc(-50% + var(--spread-x)), -50%) rotate(var(--spread-angle));
     transform-origin: 50% 78%;
@@ -2520,7 +2520,7 @@ MIT License, Copyright (c) arthur_6104 (Arthur Feltz)
   .profiles-print-card:hover,
   .profiles-print-card:focus-visible {
     z-index: 30 !important;
-    box-shadow: 0 1.5rem 2.5rem rgba(0, 0, 0, 0.65), inset 0 1px rgba(255, 255, 255, 0.55);
+    box-shadow: 0 1.5rem 2.5rem rgba(0, 0, 0, 0.7), inset 0 1px rgba(255, 255, 255, 0.35);
     transform: translate(calc(-50% + var(--spread-x)), calc(-50% - 0.8rem)) rotate(0deg) scale(1.045);
   }
 
@@ -2530,63 +2530,63 @@ MIT License, Copyright (c) arthur_6104 (Arthur Feltz)
   }
 
   .profiles-print-card--tryhackme {
-    --print-paper: linear-gradient(155deg, #D9232E 0%, #9E141D 100%);
-    --print-ink: #FFFFFF;
-    --print-mark: #FFFFFF;
-    --print-muted: rgba(255, 255, 255, 0.84);
-    --print-grid: rgba(255, 255, 255, 0.1);
-    --print-orbit: rgba(255, 255, 255, 0.24);
-    --print-arrow-bg: rgba(255, 255, 255, 0.16);
+    --print-paper: linear-gradient(155deg, #991B1B 0%, #6B1115 100%);
+    --print-ink: #F4F4F5;
+    --print-mark: #FECACA;
+    --print-muted: rgba(244, 244, 245, 0.78);
+    --print-grid: rgba(255, 255, 255, 0.08);
+    --print-orbit: rgba(255, 255, 255, 0.2);
+    --print-arrow-bg: rgba(255, 255, 255, 0.12);
   }
 
   .profiles-print-card--cylab {
-    --print-paper: linear-gradient(155deg, #0D9488 0%, #0F5E59 100%);
-    --print-ink: #FFFFFF;
-    --print-mark: #CCFBF1;
-    --print-muted: rgba(255, 255, 255, 0.84);
-    --print-grid: rgba(255, 255, 255, 0.1);
-    --print-orbit: rgba(255, 255, 255, 0.24);
-    --print-arrow-bg: rgba(255, 255, 255, 0.16);
+    --print-paper: linear-gradient(155deg, #0F766E 0%, #0B4A46 100%);
+    --print-ink: #F4F4F5;
+    --print-mark: #99F6E4;
+    --print-muted: rgba(244, 244, 245, 0.78);
+    --print-grid: rgba(255, 255, 255, 0.08);
+    --print-orbit: rgba(255, 255, 255, 0.2);
+    --print-arrow-bg: rgba(255, 255, 255, 0.12);
   }
 
   .profiles-print-card--github {
-    --print-paper: linear-gradient(155deg, #FFFFFF 0%, #F4F4F5 100%);
+    --print-paper: linear-gradient(155deg, #D4D4D8 0%, #B4B4BC 100%);
     --print-ink: #09090B;
     --print-mark: #18181B;
-    --print-muted: rgba(9, 9, 11, 0.72);
+    --print-muted: rgba(9, 9, 11, 0.7);
     --print-grid: rgba(9, 9, 11, 0.08);
     --print-orbit: rgba(9, 9, 11, 0.18);
     --print-arrow-bg: rgba(9, 9, 11, 0.07);
   }
 
   .profiles-print-card--credly {
-    --print-paper: linear-gradient(155deg, #FF7A1A 0%, #F96B07 100%);
-    --print-ink: #140900;
-    --print-mark: #2A1000;
-    --print-muted: rgba(20, 9, 0, 0.78);
-    --print-grid: rgba(20, 9, 0, 0.09);
-    --print-orbit: rgba(20, 9, 0, 0.2);
-    --print-arrow-bg: rgba(255, 255, 255, 0.24);
+    --print-paper: linear-gradient(155deg, #B84C10 0%, #8A3509 100%);
+    --print-ink: #F4F4F5;
+    --print-mark: #FED7AA;
+    --print-muted: rgba(244, 244, 245, 0.8);
+    --print-grid: rgba(255, 255, 255, 0.08);
+    --print-orbit: rgba(255, 255, 255, 0.2);
+    --print-arrow-bg: rgba(255, 255, 255, 0.12);
   }
 
   .profiles-print-card--linkedin {
-    --print-paper: linear-gradient(155deg, #0A66C2 0%, #07478A 100%);
-    --print-ink: #FFFFFF;
-    --print-mark: #FFFFFF;
-    --print-muted: rgba(255, 255, 255, 0.84);
-    --print-grid: rgba(255, 255, 255, 0.1);
-    --print-orbit: rgba(255, 255, 255, 0.24);
-    --print-arrow-bg: rgba(255, 255, 255, 0.16);
+    --print-paper: linear-gradient(155deg, #09529B 0%, #06376B 100%);
+    --print-ink: #F4F4F5;
+    --print-mark: #E0F2FE;
+    --print-muted: rgba(244, 244, 245, 0.78);
+    --print-grid: rgba(255, 255, 255, 0.08);
+    --print-orbit: rgba(255, 255, 255, 0.2);
+    --print-arrow-bg: rgba(255, 255, 255, 0.12);
   }
 
   .profiles-print-card--hackthebox {
-    --print-paper: linear-gradient(155deg, #9FEF00 0%, #86CE00 100%);
+    --print-paper: linear-gradient(155deg, #7AB800 0%, #5F9100 100%);
     --print-ink: #0B131E;
     --print-mark: #0B131E;
     --print-muted: rgba(11, 19, 30, 0.76);
-    --print-grid: rgba(11, 19, 30, 0.09);
-    --print-orbit: rgba(11, 19, 30, 0.2);
-    --print-arrow-bg: rgba(255, 255, 255, 0.28);
+    --print-grid: rgba(11, 19, 30, 0.08);
+    --print-orbit: rgba(11, 19, 30, 0.18);
+    --print-arrow-bg: rgba(255, 255, 255, 0.22);
   }
 
   .profiles-print-card-art {
