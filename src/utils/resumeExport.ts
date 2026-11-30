@@ -29,7 +29,7 @@ export function buildResumeText(): string {
   return lines.join('\n');
 }
 
-export const RESUME_PDF_PATH = '/assets/aistudio/Francis_Samuvel_resume_77c603c7.pdf';
+export const RESUME_PDF_PATH = '/Francis_Samuvel_Resume.pdf';
 export const RESUME_DOWNLOAD_FILENAME = 'Francis_Samuvel_Resume.pdf';
 
 export function triggerResumeDownload(): void {
