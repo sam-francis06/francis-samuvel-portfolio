@@ -654,7 +654,7 @@ export default function TechStack() {
             <div>
               <h2
                 id="stack-heading"
-                className="font-display text-2xl font-bold tracking-[-0.03em] text-[#D6D1CE] sm:text-3xl min-[960px]:text-[clamp(1.5rem,2.4vh,2.2rem)] leading-tight"
+                className="font-display text-2xl font-bold tracking-[-0.03em] text-[#FFFFFF] sm:text-3xl min-[960px]:text-[clamp(1.5rem,2.4vh,2.2rem)] leading-tight"
               >
                 Technical Arsenal
               </h2>
@@ -664,7 +664,7 @@ export default function TechStack() {
             <div
               role="tablist"
               aria-label="Filter skills by category"
-              className="skills-filter-scroll flex w-full max-w-full flex-nowrap gap-1 overflow-x-auto rounded-full border border-[#232323] bg-[#0D0C0C]/90 p-1 backdrop-blur-md sm:w-fit sm:max-w-full sm:self-end sm:overflow-visible sm:p-1.5 lg:self-auto"
+              className="skills-filter-scroll flex w-full max-w-full flex-nowrap gap-1 overflow-x-auto rounded-full border border-white/20 bg-[#0A0A0A]/90 p-1 shadow-[inset_0_1px_0_rgba(255,255,255,0.08)] backdrop-blur-md sm:w-fit sm:max-w-full sm:self-end sm:overflow-visible sm:p-1.5 lg:self-auto"
             >
               {FILTER_TABS.map((tab) => {
                 const active = activeCategory === tab.id;
@@ -680,17 +680,17 @@ export default function TechStack() {
                       setHoveredSkillId(null);
                       if (nextItems[0]) setSelectedSkillId(nextItems[0].id);
                     }}
-                    className={`relative flex min-h-9 shrink-0 items-center justify-center whitespace-nowrap rounded-full px-2.5 py-1.5 text-[11px] font-medium transition-colors sm:min-h-0 sm:px-3.5 sm:py-1.5 sm:text-xs ${
+                    className={`relative flex min-h-9 shrink-0 items-center justify-center whitespace-nowrap rounded-full px-2.5 py-1.5 text-[11px] transition-colors sm:min-h-0 sm:px-3.5 sm:py-1.5 sm:text-xs ${
                       active
-                        ? 'text-[#000000]'
-                        : 'text-[#766F69] hover:text-[#A09B99]'
+                        ? 'font-semibold text-[#000000]'
+                        : 'font-medium text-white/75 hover:text-[#FFFFFF]'
                     }`}
                   >
                     {active && (
                       <motion.span
                         layoutId="active-skill-filter"
                         transition={{ type: 'spring', stiffness: 420, damping: 32 }}
-                        className="absolute inset-0 rounded-full bg-gradient-to-r from-[#766F69] to-[#A09B99]"
+                        className="absolute inset-0 rounded-full bg-[#FFFFFF] shadow-[0_2px_12px_rgba(255,255,255,0.22)]"
                       />
                     )}
                     <span className="relative z-10">{tab.label}</span>
