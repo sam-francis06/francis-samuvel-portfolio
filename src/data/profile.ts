@@ -1,3 +1,5 @@
+import { IMAGES } from '../config/images';
+
 export interface AboutSubsection {
   id: string;
   index: string;
@@ -53,7 +55,7 @@ export const profile: ProfileData = {
     cgpa: '8.54',
   },
   languages: ['English', 'French', 'Tamil'],
-  portraitImage: '/images/francis-portrait.jpeg',
+  portraitImage: IMAGES.profile.portrait,
   portraitImageAlt: 'Portrait of Francis Samuvel',
   interests: [
     'Vulnerability Assessment (OWASP Top 10)',

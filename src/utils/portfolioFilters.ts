@@ -1,6 +1,7 @@
 import type { TechCategoryId, TechStackItem } from '../data/skills';
 import type { ProjectItem } from '../data/projects';
 import type { CertificateEntry } from '../data/certifications';
+import { IMAGES } from '../config/images';
 
 /**
  * Validates that an external link uses safe http/https protocols and rejects
@@ -103,7 +104,7 @@ export function createProjectFromDraft(
       securityTools,
       website: website || undefined,
       sourceCode: sourceCode || undefined,
-      image: '/images/projects/cybercouncil.png',
+      image: IMAGES.projects.cyberCouncil,
       imageAlt: `${name} architectural project preview`,
     },
   };
@@ -151,7 +152,7 @@ export function createCertificateFromDraft(
       description:
         description || `Owner-provided credential issued by ${issuer} (${completionDate}).`,
       verificationUrl: verificationUrl || undefined,
-      previewImage: '/certificates/ibm-cybersecurity-fundamentals-verified.png',
+      previewImage: IMAGES.certificates.ibmCyberFundamentals,
       previewAlt: `${title} credential preview emblem`,
       isOwnerProvided: true,
     },

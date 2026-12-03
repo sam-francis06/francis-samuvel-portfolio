@@ -1,3 +1,5 @@
+import { IMAGES } from '../config/images';
+
 export interface SecurityToolDetail {
   name: string;
   role: string;
@@ -80,7 +82,7 @@ export const initialProjects: ProjectItem[] = [
       },
     ],
     website: 'https://cybercouncil.netlify.app/',
-    image: '/images/projects/cybercouncil.png',
+    image: IMAGES.projects.cyberCouncil,
     imageAlt:
       'Cyber Council web platform homepage featuring Your Guide to Cyber Laws with pathways for individuals and police departments',
   },
@@ -134,7 +136,7 @@ export const initialProjects: ProjectItem[] = [
       },
     ],
     website: 'https://cliq.zoho.com/installapp.do?id=7592',
-    image: '/images/projects/secops-desk.jpg',
+    image: IMAGES.projects.secOpsDesk,
     imageAlt:
       'SecOps Desk Zoho Cliq SOC assistant chat interface with welcome guidance, prompt message, and incident reporting actions',
   },
@@ -186,7 +188,7 @@ export const initialProjects: ProjectItem[] = [
       },
     ],
     sourceCode: 'https://github.com/sam-francis06/LogAnalyzer',
-    image: '/images/projects/log-analyzer.png',
+    image: IMAGES.projects.logAnalyzer,
     imageAlt:
       'LogAnalyzer web interface titled Detect Suspicious User Behavior from System Logs with Choose Log File and Analyze Logs actions',
   },

@@ -11,12 +11,13 @@ import {
   type TypewriterState,
 } from '../utils/typewriter';
 import FloatingSocialStrip from './FloatingSocialStrip';
+import { IMAGES } from '../config/images';
 
 interface HeroProps {
   reducedMotion: boolean;
 }
 
-const HERO_BACKGROUND_IMAGE = '/images/hero-bg.png';
+const HERO_BACKGROUND_IMAGE = IMAGES.hero.background;
 
 const PROFESSIONAL_ROLES = [
   'Security Researcher',

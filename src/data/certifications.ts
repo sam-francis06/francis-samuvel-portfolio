@@ -1,3 +1,5 @@
+import { IMAGES } from '../config/images';
+
 export interface CertificateEntry {
   id: string;
   title: string;
@@ -23,7 +25,7 @@ export const initialCertificates: CertificateEntry[] = [
     domain: 'ISMS & Compliance',
     description:
       'Certified in ISO 27001:2022 Information Security Management System (ISMS) by Securium Academy.',
-    previewImage: '/certificates/iso27001-securium.png',
+    previewImage: IMAGES.certificates.iso27001,
     previewAlt: 'Securium Academy ISO 27001:2022 ISMS certificate issued to Francis Samuvel on 16 December 2024',
     isOwnerProvided: true,
   },
@@ -34,7 +36,7 @@ export const initialCertificates: CertificateEntry[] = [
     completionDate: '20 Jun 2025',
     domain: 'Cybersecurity',
     description: 'Earned the IBM SkillsBuild Cybersecurity Fundamentals credential.',
-    previewImage: '/certificates/ibm-cybersecurity-fundamentals-verified.png',
+    previewImage: IMAGES.certificates.ibmCyberFundamentals,
     previewAlt: 'IBM SkillsBuild Cybersecurity Fundamentals badge and certificate issued 20 June 2025',
     verificationUrl: 'https://www.credly.com/badges/2f2adffe-c485-4c80-8190-7d2ba1c74cf4',
     isOwnerProvided: true,
@@ -46,7 +48,7 @@ export const initialCertificates: CertificateEntry[] = [
     completionDate: '3 Jun 2025',
     domain: 'Cybersecurity',
     description: 'Completed Deloitte cyber security practical tasks through the Forage job simulation.',
-    previewImage: '/certificates/deloitte-cyber-job-simulation.png',
+    previewImage: IMAGES.certificates.deloitteSimulation,
     previewAlt: 'Deloitte Cyber Job Simulation certificate of completion issued 3 June 2025',
     isOwnerProvided: true,
   },
@@ -57,7 +59,7 @@ export const initialCertificates: CertificateEntry[] = [
     completionDate: '19 Dec 2024',
     domain: 'Ethical Hacking',
     description: 'Earned Ethical Hacker certification from Cisco Networking Academy.',
-    previewImage: '/certificates/cisco-ethical-hacker.png',
+    previewImage: IMAGES.certificates.ciscoEthicalHacker,
     previewAlt: 'Cisco Networking Academy verified Ethical Hacker course completion certificate dated 19 December 2024',
     isOwnerProvided: true,
   },
@@ -68,7 +70,7 @@ export const initialCertificates: CertificateEntry[] = [
     completionDate: '27 Dec 2024',
     domain: 'Exposure Management',
     description: 'Earned the XM Cyber Exposure Management Expert credential.',
-    previewImage: '/certificates/xm-cyber-exposure-management-expert.png',
+    previewImage: IMAGES.certificates.xmCyberExpert,
     previewAlt: 'XM Cyber Exposure Management Expert badge issued to Francis Samuvel on 27 December 2024',
     verificationUrl: 'https://www.credly.com/go/NICVRtbe',
     isOwnerProvided: true,
@@ -80,7 +82,7 @@ export const initialCertificates: CertificateEntry[] = [
     completionDate: '24 Dec 2025',
     domain: 'Hands-on Labs',
     description: 'Completed 24 cybersecurity challenges in TryHackMe Advent of Cyber 2025.',
-    previewImage: '/certificates/tryhackme-advent-of-cyber-2025.jpg',
+    previewImage: IMAGES.certificates.tryHackMeAdvent2025,
     previewAlt: 'TryHackMe Advent of Cyber 2025 certificate recognizing completion of 24 cybersecurity challenges',
     isOwnerProvided: true,
   },
