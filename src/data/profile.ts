@@ -25,8 +25,6 @@ export interface ProfileData {
   languages: string[];
   portraitImage: string;
   portraitImageAlt: string;
-  profileImage: string;
-  profileImageAlt: string;
   interests: string[];
   achievements: string[];
   aboutSubsections: AboutSubsection[];
@@ -55,11 +53,8 @@ export const profile: ProfileData = {
     cgpa: '8.54',
   },
   languages: ['English', 'French', 'Tamil'],
-  portraitImage: '/assets/aistudio/Francis_Samuvel_c28dd113.jpeg',
+  portraitImage: '/images/francis-portrait.jpeg',
   portraitImageAlt: 'Portrait of Francis Samuvel',
-  profileImage: '/src/assets/images/about_profile_editorial_1795668432607.jpg',
-  profileImageAlt:
-    'Minimalist dark cybersecurity research workstation representing Francis Samuvel’s digital workspace',
   interests: [
     'Vulnerability Assessment (OWASP Top 10)',
     'Incident Response & SOC Fundamentals',

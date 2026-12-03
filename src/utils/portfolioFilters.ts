@@ -103,7 +103,7 @@ export function createProjectFromDraft(
       securityTools,
       website: website || undefined,
       sourceCode: sourceCode || undefined,
-      image: '/src/assets/images/project_cybercouncil_1795668434884.jpg',
+      image: '/images/projects/cybercouncil.png',
       imageAlt: `${name} architectural project preview`,
     },
   };
@@ -151,7 +151,7 @@ export function createCertificateFromDraft(
       description:
         description || `Owner-provided credential issued by ${issuer} (${completionDate}).`,
       verificationUrl: verificationUrl || undefined,
-      previewImage: '/src/assets/images/cert_ibm_preview_1795668437073.jpg',
+      previewImage: '/certificates/ibm-cybersecurity-fundamentals-verified.png',
       previewAlt: `${title} credential preview emblem`,
       isOwnerProvided: true,
     },

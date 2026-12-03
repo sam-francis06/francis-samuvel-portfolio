@@ -28,8 +28,6 @@ export interface LabProfileRecord {
   domains: string[];
   difficulty?: DifficultyBreakdown;
   learningPaths?: LearningPathProgress[];
-  snapshotImage: string;
-  snapshotAlt: string;
 }
 
 /**
@@ -69,9 +67,6 @@ export const labProfiles: LabProfileRecord[] = [
       'Incident Response',
       'Malware Analysis',
     ],
-    snapshotImage: '/assets/aistudio/image_d849d07b.png',
-    snapshotAlt:
-      'Verified TryHackMe dashboard for FrancisSamuvel showing Top 1% ranking, Gold league, 100-day streak, 2,733 yearly events, and top security tools',
   },
   {
     id: 'cylab',
@@ -105,8 +100,5 @@ export const labProfiles: LabProfileRecord[] = [
       'Reverse Engineering',
       'General Skills',
     ],
-    snapshotImage: '/assets/aistudio/image_4c8be5ea.png',
-    snapshotAlt:
-      'Verified CyLab Academy dashboard for @Samenfr showing 272 completed challenges across Easy, Medium, and Hard tiers plus active learning paths',
   },
 ];

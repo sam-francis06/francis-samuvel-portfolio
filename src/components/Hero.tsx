@@ -16,7 +16,7 @@ interface HeroProps {
   reducedMotion: boolean;
 }
 
-const HERO_BACKGROUND_IMAGE = '/assets/aistudio/image_ab308a10.png';
+const HERO_BACKGROUND_IMAGE = '/images/hero-bg.png';
 
 const PROFESSIONAL_ROLES = [
   'Security Researcher',
@@ -153,9 +153,8 @@ export default function Hero({ reducedMotion }: HeroProps) {
                 <span aria-hidden="true">{activeRoleText}</span>
                 <span
                   aria-hidden="true"
-                  className={`ml-0.5 inline-block h-[1.05em] w-[2px] align-[-0.14em] bg-[#D6D1CE] ${
-                    isCaretBlinking ? 'typewriter-caret' : 'opacity-100'
-                  }`}
+                  className={`ml-0.5 inline-block h-[1.05em] w-[2px] align-[-0.14em] bg-[#D6D1CE] ${isCaretBlinking ? 'typewriter-caret' : 'opacity-100'
+                    }`}
                 />
               </span>
               <span className="sr-only">

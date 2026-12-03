@@ -80,7 +80,7 @@ export const initialProjects: ProjectItem[] = [
       },
     ],
     website: 'https://cybercouncil.netlify.app/',
-    image: '/assets/aistudio/image_d7f63752.png',
+    image: '/images/projects/cybercouncil.png',
     imageAlt:
       'Cyber Council web platform homepage featuring Your Guide to Cyber Laws with pathways for individuals and police departments',
   },
@@ -134,7 +134,7 @@ export const initialProjects: ProjectItem[] = [
       },
     ],
     website: 'https://cliq.zoho.com/installapp.do?id=7592',
-    image: '/assets/aistudio/secops_desk_interface.jpg',
+    image: '/images/projects/secops-desk.jpg',
     imageAlt:
       'SecOps Desk Zoho Cliq SOC assistant chat interface with welcome guidance, prompt message, and incident reporting actions',
   },
@@ -186,7 +186,7 @@ export const initialProjects: ProjectItem[] = [
       },
     ],
     sourceCode: 'https://github.com/sam-francis06/LogAnalyzer',
-    image: '/assets/aistudio/image_88e8a502.png',
+    image: '/images/projects/log-analyzer.png',
     imageAlt:
       'LogAnalyzer web interface titled Detect Suspicious User Behavior from System Logs with Choose Log File and Analyze Logs actions',
   },
